@@ -6,3 +6,6 @@
 [Python @ MSDN](https://msdn.microsoft.com/en-us/library/dn705848.aspx)
 * * *
 [Python.org Getting Started](https://www.python.org/about/gettingstarted/)
+* * *
+# DAY ONE Links
+[https://github.com/albeaver/CoderDojoPython/wiki/DAY-ONE-Challenges](Challenges)
