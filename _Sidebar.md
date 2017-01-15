@@ -9,4 +9,6 @@
 * * *
 # DAY ONE Links
 [Challenges](https://github.com/albeaver/CoderDojoPython/wiki/DAY-ONE-Challenges)
+
+
 [Help Guide](https://github.com/albeaver/CoderDojoPython/wiki/DAY-ONE-Help-Guide)
