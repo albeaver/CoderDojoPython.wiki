@@ -8,4 +8,5 @@
 [Python.org Getting Started](https://www.python.org/about/gettingstarted/)
 * * *
 # DAY ONE Links
-[https://github.com/albeaver/CoderDojoPython/wiki/DAY-ONE-Challenges](Challenges)
+[Challenges](https://github.com/albeaver/CoderDojoPython/wiki/DAY-ONE-Challenges)
+[Help Guide](https://github.com/albeaver/CoderDojoPython/wiki/DAY-ONE-Help-Guide)
