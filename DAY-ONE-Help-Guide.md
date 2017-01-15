@@ -39,7 +39,7 @@ print(a)
 * If fires if the criteria is met
 * Elif fires if the previous criteria is not met, but that criteria is met
 * Else fires if none of the criteria is met
-```
+
 ## Input
 Input is how a user interacts with the application
 ```
